@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Bitencourt, desenvolvedor Java</title>
+<meta name="description" content="Portfólio de Pedro Bitencourt: back-end com Java, Spring Boot e PostgreSQL. Projetos ClickSmile e Smart Barter. Busco estágio, trainee ou vaga júnior.">
+<link rel="canonical" href="https://p3drobitencourt.github.io/">
+<meta name="theme-color" content="#0a1530">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Pedro Bitencourt, desenvolvedor Java">
+<meta property="og:description" content="Back-end com Java, Spring Boot e PostgreSQL. Projetos, decisões técnicas e contato.">
+<meta property="og:url" content="https://p3drobitencourt.github.io/">
+<meta property="og:image" content="https://p3drobitencourt.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="pular" href="#resumo">Pular para o conteúdo</a>
+
+<header class="barra" id="barra">
+  <div class="largura barra-linha">
+    <a class="marca" href="#inicio">Pedro Bitencourt</a>
+    <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Seções">
+      <a href="#inicio">Início</a>
+      <a href="#resumo">30 segundos</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#engenharia">Engenharia</a>
+      <a href="#conhecimentos">Conhecimentos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#estudos">Estudos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="inicio" id="inicio">
+  <picture>
+    <source media="(max-width: 760px)" srcset="assets/ceu-m.webp" type="image/webp">
+    <source srcset="assets/ceu.webp" type="image/webp">
+    <img class="ceu" src="assets/ceu.jpg" width="1800" height="720" alt="" fetchpriority="high">
+  </picture>
+  <div class="largura inicio-texto">
+    <h1>Pedro Bitencourt</h1>
+    <p class="cargo">Desenvolvedor Java, em busca da primeira vaga na área.</p>
+    <p class="apoio">Construo APIs com Spring Boot e PostgreSQL. Meu projeto principal é o ClickSmile, uma agenda para clínicas odontológicas.</p>
+    <p class="acoes">
+      <a class="botao" href="#resumo">Conhecer em 30 segundos</a>
+      <a class="botao claro" href="#projetos">Ver os projetos</a>
+    </p>
+  </div>
+  <p class="largura legenda">Cada estrela é um commit meu: 368, de setembro de 2024 a dezembro de 2026, espalhados pela hora em que saíram.</p>
+</section>
+
+<section class="bloco" id="resumo">
+  <div class="largura grade">
+    <h2>Conheça Pedro em 30 segundos</h2>
+    <div>
+      <dl class="ficha">
+        <div><dt>O que busco</dt><dd>Estágio, trainee ou vaga júnior em desenvolvimento back-end com Java.</dd></div>
+        <div><dt>Onde</dt><dd>Remoto, de preferência. Aceito híbrido e presencial, e posso mudar de cidade.</dd></div>
+        <div><dt>Formação</dt><dd>Sistemas de Informação no IFSULDEMINAS, campus Machado. TCC defendido, colação de grau prevista para abril de 2027.</dd></div>
+        <div><dt>Hoje</dt><dd>Trabalho registrado em um provedor de internet, com atendimento e apoio à infraestrutura. Também fiz o site da empresa.</dd></div>
+        <div><dt>O que já construí</dt><dd><a href="#clicksmile">ClickSmile</a>, agenda para clínicas em Java e Spring Boot, e <a href="#smart-barter">Smart Barter</a>, meu TCC em dupla.</dd></div>
+      </dl>
+      <p class="acoes">
+        <a class="botao" href="Pedro-Bitencourt-Curriculo.pdf">Baixar currículo em PDF</a>
+        <a class="botao contorno" href="https://www.linkedin.com/in/-pedrobitencourt/">Conversar no LinkedIn</a>
+        <a class="botao contorno" href="mailto:pedro.b1tencourt2801@gmail.com?subject=Vaga%20em%20desenvolvimento%20Java">Enviar e-mail</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="bloco escuro" id="projetos">
+  <div class="largura">
+    <h2>Projetos</h2>
+
+    <article class="projeto" id="clicksmile">
+      <div class="projeto-topo">
+        <h3>ClickSmile</h3>
+        <p class="resumo">Agenda para clínicas odontológicas. Várias clínicas usam o mesmo sistema, e cada uma só enxerga os próprios dados.</p>
+        <p class="links">
+          <a href="https://click-smile.vercel.app">Abrir a demonstração</a>
+          <a href="https://github.com/p3drobitencourt/ClickSmile">Ver o código</a>
+        </p>
+      </div>
+      <figure class="fluxo">
+        <ol>
+          <li><b>Angular</b><span>envia o pedido com o token JWT</span></li>
+          <li><b>Spring Boot</b><span>lê a clínica no token e ativa o isolamento</span></li>
+          <li><b>Filtro do Hibernate</b><span>limita as consultas à clínica</span></li>
+          <li><b>PostgreSQL</b><span>confere de novo, com Row Level Security</span></li>
+        </ol>
+        <figcaption>O caminho de um pedido. A clínica é conferida na aplicação e outra vez no banco.</figcaption>
+      </figure>
+      <div class="colunas">
+        <div><h4>Problema</h4><p>O paciente precisa achar um dentista e marcar um horário livre. A clínica não pode ter dois pacientes no mesmo horário nem dados visíveis para outra clínica.</p></div>
+        <div><h4>Minha participação</h4><p>Projeto de minha autoria, iniciado em abril de 2026. Defini o produto, as regras e as decisões técnicas, e desenvolvi com apoio de agentes de IA.</p></div>
+        <div><h4>Tecnologias</h4><p>Java 21, Spring Boot 3.5, Spring Data JPA, Spring Security, PostgreSQL, Flyway, WebSocket e Angular 21.</p></div>
+      </div>
+      <details>
+        <summary>Arquitetura, desafios e resultados do ClickSmile</summary>
+        <div class="colunas">
+          <div><h4>Arquitetura</h4><p>Uma API REST e um canal WebSocket para o chat. Controllers, services com as regras de agenda e repositórios JPA. O front-end fica na Vercel, e o back-end, no Render.</p></div>
+          <div><h4>Desafio</h4><p>A sessão caía quando a página era recarregada antes de a resposta chegar, porque o refresh token mudava a cada uso. Agora ele muda no máximo uma vez por dia.</p></div>
+          <div><h4>O que dá para conferir</h4><p>23 migrations versionadas. O <a href="https://github.com/p3drobitencourt/ClickSmile/actions">GitHub Actions</a> compila, roda os testes padrão e testa o sistema no navegador a cada push.</p></div>
+          <div><h4>O que falta</h4><p>Os testes de integração com banco real ainda não rodam no CI, e parte deles falha. A correção está em pull requests abertos.</p></div>
+        </div>
+        <p class="nota">Para testar, crie uma conta fictícia de paciente e escolha a “Clínica Sorriso (Demonstração)”. O servidor usa um plano gratuito: se a lista de clínicas não carregar, espere cerca de um minuto e tente de novo.</p>
+      </details>
+    </article>
+
+    <article class="projeto" id="smart-barter">
+      <div class="projeto-topo">
+        <h3>Smart Barter</h3>
+        <p class="resumo">O cafeicultor pega o adubo hoje e paga com sacas da próxima safra. A plataforma registra esse acordo em blockchain, da proposta à liquidação.</p>
+        <p class="links"><a href="https://github.com/LuisGustavo52/smartBarter">Ver o código</a></p>
+      </div>
+      <figure class="telas">
+        <img src="assets/sb-vitrine.webp" width="1200" height="646" loading="lazy" alt="Vitrine de insumos do Smart Barter: cada produto mostra o preço em sacas de café e a nota de reputação do fornecedor.">
+        <img src="assets/sb-checkout.webp" width="640" height="968" loading="lazy" alt="Checkout da proposta: 25 toneladas vezes 1,5 saca dá 37,5, e 38 sacas são registradas na cédula.">
+        <figcaption>Vitrine de insumos e checkout, com dados de exemplo.</figcaption>
+      </figure>
+      <div class="colunas">
+        <div><h4>Problema</h4><p>No Sul de Minas, trocar insumo por café futuro é comum, mas o acordo ainda depende de papel e de confiança.</p></div>
+        <div><h4>Minha parte</h4><p>Checkout, cálculo das sacas, notificações, histórico de transações e nota de reputação. TCC em dupla com <a href="https://github.com/LuisGustavo52">Luis Gustavo Teodoro da Silva</a>.</p></div>
+        <div><h4>Tecnologias</h4><p>TypeScript, NestJS, Next.js, PostgreSQL no Supabase, Solidity e Hardhat.</p></div>
+      </div>
+      <details>
+        <summary>Blockchain, desafios e resultados do Smart Barter</summary>
+        <div class="colunas">
+          <div><h4>Por que blockchain</h4><p>A Cédula de Produto Rural (CPR) vira um ativo digital único, um NFT. Ele é emitido no aceite da proposta e deixa de existir quando a dívida é liquidada.</p></div>
+          <div><h4>Desafio</h4><p>A blockchain local era zerada a cada reinício e levava o histórico junto. Criei um serviço que copia cada evento para o banco, e a reputação passou a ser calculada a partir dele.</p></div>
+          <div><h4>O que dá para conferir</h4><p>43 testes automatizados na API e 6 no contrato inteligente. O ciclo funciona da proposta à liquidação.</p></div>
+          <div><h4>Situação</h4><p>MVP em rede local. Não está em produção nem em rede pública.</p></div>
+        </div>
+      </details>
+    </article>
+
+    <h3 class="outros-titulo">Outros projetos</h3>
+    <ul class="outros">
+      <li><h4><a href="https://github.com/p3drobitencourt/EstudoChatUDP">Chat com sockets</a></h4><p>Conversa entre dois computadores, sem servidor, em Java puro. Fiz para entender sockets, threads e o padrão Factory. O modo UDP funciona nos dois sentidos; o TCP ainda precisa de ajuste.</p><p class="com">Individual. Java, Swing</p></li>
+      <li><h4><a href="https://github.com/LuisGustavo52/CRUD-spring-tdi-II">Retromaster</a></h4><p>Cadastro de máquinas e fabricantes. Fiz o módulo de fabricantes: entidade, repositório, controller, telas e validação.</p><p class="com">Em dupla. Java, Spring Boot, Thymeleaf, MySQL</p></li>
+      <li><h4><a href="https://github.com/p3drobitencourt/Dabar">Dabar</a></h4><p>Aplicativo Android de resumos em áudio. Fiz a base do acesso a dados, o CRUD de metas, os lembretes e a navegação.</p><p class="com">Grupo de quatro. Java, Room, Firebase</p></li>
+      <li><h4><a href="https://github.com/p3drobitencourt/APIFLASK-ChatBot">Assistente RAG</a></h4><p>API que busca trechos em uma base própria e pede a um modelo pronto, o Gemini, que escreva a resposta. Nenhum modelo foi treinado.</p><p class="com">Em dupla. Python, Flask, pgvector</p></li>
+      <li><h4><a href="https://github.com/LuisGustavo52/cd-ranking-hospitais-DATASUS">Hospitais do SUS</a></h4><p>Compara os hospitais de Minas Gerais com o esperado para os procedimentos que cada um realiza. Trabalhei no dashboard e na revisão da limpeza e dos cálculos.</p><p class="com">Grupo de quatro. Python, Streamlit, DATASUS</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bloco" id="engenharia">
+  <div class="largura">
+    <div class="grade">
+      <h2>Engenharia e decisões técnicas</h2>
+      <p class="lead">Dois pacientes pedem as 9h do mesmo dentista, no mesmo instante. Conferir se o horário está livre antes de gravar não basta, porque os dois conferem e os dois veem o horário livre.</p>
+    </div>
+
+    <div class="prova" id="prova">
+      <fieldset>
+        <legend>Escolha como o sistema protege o horário</legend>
+        <label><input type="radio" name="modo" value="codigo" checked> <span>Só conferir no código</span></label>
+        <label><input type="radio" name="modo" value="banco"> <span>Conferir e travar no banco</span></label>
+      </fieldset>
+      <div class="pistas">
+        <div class="pista"><b>Ana pede 9h</b><ol id="pista-a"><li>Confere</li><li>Grava</li><li>Resposta</li></ol></div>
+        <div class="pista"><b>Bruno pede 9h</b><ol id="pista-b"><li>Confere</li><li>Grava</li><li>Resposta</li></ol></div>
+      </div>
+      <div class="prova-pe">
+        <button class="botao" id="disparar" type="button">Enviar os dois pedidos</button>
+        <p id="veredito" role="status">Simulação no navegador da regra usada no ClickSmile.</p>
+      </div>
+    </div>
+
+    <div class="decisoes">
+      <article>
+        <h3>O banco recusa horários sobrepostos</h3>
+        <p>Uma restrição de exclusão no PostgreSQL impede dois períodos sobrepostos para o mesmo dentista. A API transforma a recusa em HTTP 409, e a tela explica o motivo.</p>
+        <pre tabindex="0"><code>ALTER TABLE agendamento
+  ADD CONSTRAINT ex_agendamento_sem_sobreposicao
+  EXCLUDE USING gist (
+    tenant_id WITH =,
+    dentista_usuario_id WITH =,
+    periodo WITH &amp;&amp;
+  )
+  WHERE (deleted_at IS NULL
+    AND status IN ('PENDENTE', 'CONFIRMADO'));</code></pre>
+        <p><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/resources/db/migration/V1__clicksmile_mvp.sql">Migration V1</a> e <a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/config/ApiProblemDetailsAdvice.java">tratamento do erro</a></p>
+      </article>
+      <article>
+        <h3>Duas barreiras entre clínicas</h3>
+        <p>Um aspecto ativa o filtro do Hibernate e informa ao PostgreSQL qual é a clínica, antes de cada acesso. Se uma consulta escapar do filtro, a política do banco ainda recusa a linha.</p>
+        <pre tabindex="0"><code>CREATE POLICY agendamento_tenant_isolation
+  ON agendamento TO clicksmile_app
+  USING (tenant_id =
+    (NULLIF(current_setting(
+      'app.tenant_id', true), ''))::uuid);</code></pre>
+        <p><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/security/TenantAspect.java">TenantAspect</a> e <a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/resources/db/migration/V11__enable_rls_policies.sql">migration V11</a>, de onde vem o trecho resumido acima</p>
+      </article>
+      <article>
+        <h3>Sessão curta, renovação guardada</h3>
+        <p>O token de acesso é um JWT de 15 minutos. O de renovação fica em um cookie HttpOnly, fora do alcance do JavaScript, e no banco só existe o hash dele.</p>
+        <p><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/security/RefreshTokenService.java">RefreshTokenService</a></p>
+      </article>
+      <article>
+        <h3>Histórico que sobrevive ao reinício</h3>
+        <p>No Smart Barter, um indexador lê os eventos da blockchain e grava cada um no banco. O histórico e a reputação deixam de depender do nó local.</p>
+        <p><a href="https://github.com/LuisGustavo52/smartBarter/blob/main/api/src/historico/historico-indexer.service.ts">Indexador</a> e <a href="https://github.com/LuisGustavo52/smartBarter/blob/main/api/src/reputacao/reputacao.logic.ts">regra da reputação</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bloco cinza" id="conhecimentos">
+  <div class="largura grade">
+    <div><h2>Conhecimentos</h2><p>Sem barra de porcentagem. Cada item leva ao código em que foi usado.</p></div>
+    <div class="tabela"><table>
+      <thead><tr><th scope="col">Conhecimento</th><th scope="col">Onde ver</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">API REST com Spring Boot</th><td><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/controller/AgendamentoController.java">AgendamentoController</a>, no ClickSmile</td></tr>
+        <tr><th scope="row">Regras de negócio em services</th><td><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/service/AgendamentoService.java">AgendamentoService</a>, no ClickSmile</td></tr>
+        <tr><th scope="row">JPA e Hibernate</th><td><a href="https://github.com/p3drobitencourt/ClickSmile/tree/main/backend/src/main/java/projetosSpringcom/example/ClickSmile/repository">Repositórios</a>, no ClickSmile</td></tr>
+        <tr><th scope="row">SQL, PostgreSQL e Flyway</th><td><a href="https://github.com/p3drobitencourt/ClickSmile/tree/main/backend/src/main/resources/db/migration">23 migrations</a>, no ClickSmile</td></tr>
+        <tr><th scope="row">Testes com JUnit 5 e Mockito</th><td><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/backend/src/test/java/projetosSpringcom/example/ClickSmile/service/AgendamentoServiceTest.java">AgendamentoServiceTest</a>, no ClickSmile</td></tr>
+        <tr><th scope="row">Orientação a objetos e threads</th><td><a href="https://github.com/p3drobitencourt/EstudoChatUDP/tree/main/src">Chat com sockets</a></td></tr>
+        <tr><th scope="row">TypeScript, NestJS e Next.js</th><td><a href="https://github.com/LuisGustavo52/smartBarter/tree/main/api/src">API</a> e <a href="https://github.com/LuisGustavo52/smartBarter/tree/main/frontend">telas</a> do Smart Barter</td></tr>
+        <tr><th scope="row">Integração contínua</th><td><a href="https://github.com/p3drobitencourt/ClickSmile/blob/main/.github/workflows/ci.yml">GitHub Actions</a>, no ClickSmile</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="bloco" id="trajetoria">
+  <div class="largura grade">
+    <h2>Trajetória</h2>
+    <ol class="tempo">
+      <li><time>2023</time><div><h3>Sistemas de Informação</h3><p>Entrada no bacharelado do IFSULDEMINAS, campus Machado.</p></div></li>
+      <li><time>2024</time><div><h3>Robótica com Arduino</h3><p>Curso de extensão para alunos da rede estadual.</p></div></li>
+      <li><time>2025</time><div><h3>Intertel</h3><p>Entrada no provedor de internet, onde sigo até hoje. Atendo clientes, apoio a infraestrutura, organizo e planejo atividades. Desenvolvi o site da empresa com React e TypeScript. Meu cargo não é de desenvolvedor.</p></div></li>
+      <li><time>2026</time><div><h3>ClickSmile, Inovatec e TCC</h3><p>Comecei o ClickSmile em abril. Fiquei em 2º lugar na feira Inovatec com o easyGrão, em equipe de quatro. Em dezembro, defendi o Smart Barter.</p></div></li>
+      <li><time>2027</time><div><h3>Colação de grau</h3><p>Prevista para abril.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="bloco cinza" id="estudos">
+  <div class="largura grade">
+    <h2>Estudos</h2>
+    <div class="estudos">
+      <div><h3>Aprofundando agora</h3><p>Spring Security, Docker, Angular e testes de integração. Já aparecem no ClickSmile, onde usei apoio de IA, e estudo para dominar cada parte.</p></div>
+      <div><h3>Cursos concluídos</h3><ul><li>AWS Academy, Generative AI Foundations (junho de 2026)</li><li>Cisco, CCNA: Introduction to Networks (fevereiro de 2026)</li><li>Cisco, Linux Unhatched (setembro de 2025)</li></ul></div>
+      <div><h3>Idiomas</h3><p>Português nativo e inglês básico.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contato" id="contato">
+  <div class="largura">
+    <h2>Tem uma vaga para quem está começando em Java?</h2>
+    <p>Respondo por LinkedIn e e-mail.</p>
+    <p class="acoes">
+      <a class="botao" href="https://www.linkedin.com/in/-pedrobitencourt/">Conversar no LinkedIn</a>
+      <a class="botao claro" href="mailto:pedro.b1tencourt2801@gmail.com?subject=Vaga%20em%20desenvolvimento%20Java">Enviar e-mail</a>
+    </p>
+    <ul>
+      <li><a href="mailto:pedro.b1tencourt2801@gmail.com">pedro.b1tencourt2801@gmail.com</a></li>
+      <li><a href="https://github.com/p3drobitencourt">github.com/p3drobitencourt</a></li>
+      <li><a href="Pedro-Bitencourt-Curriculo.pdf">Currículo em PDF</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js" defer></script>
+</body>
+</html>
